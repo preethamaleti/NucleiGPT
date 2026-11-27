@@ -1,0 +1,2 @@
+CLEAR-I reactor uses Lead-Bismuth Eutectic (LBE) as coolant.
+It is chosen for good heat transfer and safety properties.

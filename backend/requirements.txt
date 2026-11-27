@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+torch
+transformers
+peft
+langchain
+langchain-huggingface
+langchain-community
+faiss-cpu

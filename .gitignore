@@ -1,0 +1,104 @@
+# ======================
+
+# Python
+
+# ======================
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+.env
+venv/
+.env/
+*.db
+*.sqlite3
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# ======================
+
+# Node / Frontend
+
+# ======================
+
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vite
+
+.vite/
+
+# ======================
+
+# Environment / Secrets
+
+# ======================
+
+.env*
+*.env
+
+# ======================
+
+# Large ML Models (CRITICAL)
+
+# ======================
+
+qwen/
+Qwen2.5-3b-func/
+adapters/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# ======================
+
+# Data files
+
+# ======================
+
+*.jsonl
+*.csv
+*.tsv
+uploads/
+
+# ======================
+
+# RAG / Indexes
+
+# ======================
+
+RAG/nuclear_faiss_index/
+
+# ======================
+
+# OS / Editor junk
+
+# ======================
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ======================
+
+# Misc
+
+# ======================
+
+*.zip
+*.pdf
+*.docx
+
